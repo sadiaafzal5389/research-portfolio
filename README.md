@@ -13,6 +13,8 @@ I am a Project Officer – Biodiversity at The Urban Unit, Pakistan. My work spa
 - [Karachi Climate Action Plan — Biodiversity and Nature-Based Solutions](karachi-climate-action-plan-biodiversity.md) — public climate plan biodiversity references.
 - [Karachi City Biodiversity Index](karachi-city-biodiversity-index.md) — ecological baselining and indicator research.
 
+- [Pakpattan — Dal Waryam Forest Park Development](pakpattan-dal-waryam-forest-park.md) — forest conservation proposal and conceptual design, Sahiwal Regional Development Plan.
+
 ## Published technical project
 
 ### Bahawalpur City Biodiversity Action Plan (2025)
