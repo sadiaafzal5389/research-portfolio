@@ -6,7 +6,7 @@
 
 ## Project overview
 
-The Urban Unit’s WATSAN (Water & Sanitation) Infrastructure in Punjab programme covers 200 small and medium cities and supports evidence-based municipal infrastructure planning. My contribution focused on the assessment of roads and parks and preparation of town-level sectoral proposals.
+The Urban Unit’s WATSAN (Water & Sanitation) Infrastructure in Punjab programme covers 200 small and medium cities and supports evidence-based municipal infrastructure planning. My contribution focused on the assessment of roads and parks and preparation of sectoral plans.
 
 ## My contributions
 
@@ -15,15 +15,15 @@ The Urban Unit’s WATSAN (Water & Sanitation) Infrastructure in Punjab programm
 - Participated in stakeholder meetings to discuss local priorities and proposed interventions.
 - Developed road and park improvement proposals based on field observations, existing-condition assessments and stakeholder consultations.
 
-## Town-level plans
+## Sectoral plans
 
-My planning assignments included the following five towns in the Bahawalpur region:
+My planning assignments included the following five locations in the Bahawalpur region:
 
-- Samma Satta – Town Sectoral Plan
-- Yazman – Town Sectoral Plan
-- Ahmadpur East – Town Sectoral Plan
-- Khairpur Tamewali – Town Sectoral Plan
-- Uch Sharif – Town Sectoral Plan
+- Samma Satta – Sectoral Plan
+- Yazman – Sectoral Plan
+- Ahmadpur East – Sectoral Plan
+- Khairpur Tamewali – Sectoral Plan
+- Uch Sharif – Sectoral Plan
 
 ## Skills demonstrated
 
