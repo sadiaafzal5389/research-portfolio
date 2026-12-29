@@ -31,4 +31,16 @@ My contribution supported the evidence base and technical planning process for t
 
 This case study describes my contribution to the wider team project; no unpublished monitoring datasets, internal reports or sensitive information are reproduced.
 
+## Fieldwork photos
+
+![Air quality field survey with the monitoring team](https://github.com/user-attachments/assets/df6e8224-b050-494e-899a-4d79cc89720a)
+
+*Field survey in Bahawalpur — team collecting observations and monitoring environmental conditions.*
+
+![Field assessment near potential pollution sources](https://github.com/user-attachments/assets/55fc5343-6e44-4920-acb6-9cc24c666abb)
+
+*Site-level assessment during the Air Quality Action Plan fieldwork.*
+
+Photo source: AQAP Bahawalpur, Annex A (Pollution Sources), The Urban Unit; selected and provided by Sadia Afzal for this portfolio.
+
 [Back to research portfolio](README.md)
