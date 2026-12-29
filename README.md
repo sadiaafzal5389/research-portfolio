@@ -16,6 +16,7 @@ I am a Project Officer – Biodiversity at The Urban Unit, Pakistan. My work spa
 - [Apni Chhat Apna Ghar Programme (ACAG)](apni-chhat-apna-ghar-impact-study.md) — T1, T2, FV approvals and social and environmental impact assessment.
 - [Sustainable Development Goals (SDGs) and Third-Party Validation (TPV)](sustainable-development-goals-third-party-validation.md) — stakeholder meetings and Bahawalpur road scheme validation with the engineering team.
 - [WATSAN – 200 Cities | Roads and Parks Sectoral Planning](watsan-200-cities-roads-parks-digitization.md) — field surveys, existing-condition assessment, stakeholder meetings and proposed plans.
+- [Kohat, Hangu and Tank District Land Use Plans](kohat-hangu-tank-land-use-plans.md) — literature research, soil composition and existing situation reports.
 
 ## Published technical project
 
@@ -45,3 +46,4 @@ I am a Project Officer – Biodiversity at The Urban Unit, Pakistan. My work spa
 - Urban biodiversity, nature-based solutions and climate resilience
 - Air and water quality, greenhouse gas inventories and environmental analysis
 - Scientific writing, evidence synthesis and AI evaluation
+
