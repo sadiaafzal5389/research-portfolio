@@ -1,2 +1,38 @@
-# research-portfolio
-Sadia Afzal | Research publications, biodiversity, climate and environmental science projects.
+# Sadia Afzal | Research Portfolio
+
+**MPhil Botany | Biodiversity & Environmental Science | Research, Data Analysis & Scientific Writing**
+
+I am a Project Officer – Biodiversity at The Urban Unit, Pakistan. My work spans urban ecology, biodiversity conservation, climate and environmental planning, water management, scientific research and AI response evaluation.
+
+[Google Scholar](https://scholar.google.com/citations?user=OLtyoZ8AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/sadia-afzal-10076816b/)
+
+## Published technical project
+
+### Bahawalpur City Biodiversity Action Plan (2025)
+
+**Role:** Co-author, The Urban Unit. The plan establishes a biodiversity baseline and identifies conservation action through field assessment, biodiversity indicators, habitat and vegetation analysis, stakeholder engagement and nature-based interventions.
+
+[Read the official report](https://urbanunit.gov.pk/Download/publications/Files/27/2026/Bahawalpur_CBAP_Final14012026.pdf) · Author credits are on page iv.
+
+## Research publications
+
+| Year | Publication | Source |
+|---|---|---|
+| 2023 | Grasp of wheat leaf rust through plant leaves extract and bioagent as an eco-friendly measure | *Journal of King Saud University – Science*, 35(2), 102452. [Article](https://doi.org/10.1016/j.jksus.2022.102452) · [Corrigendum](https://jksus.org/corrigendum-to-grasp-of-wheat-leaf-rust-through-plant-leaves-extract-and-bioagent-as-an-eco-friendly-measure-j-king-saud-univ-sci-352-2023-102452/) |
+| 2023 | Climate Change and Water Scarcity Nexus: Response and Coping Behaviour of Quetta Agriculture | *International Journal of Innovative Science and Research Technology*, 8(9). [Article](https://doi.org/10.5281/zenodo.8420187) |
+| 2022 | Potential of Trichoderma Isolates to Control Plant Pathogen, Leaf Rust on Different Commercial Wheat Varieties/Genotypes | *Wheat – Recent Advances*, IntechOpen. [Book chapter](https://www.intechopen.com/chapters/83162) |
+| 2022 | Screening of Wheat (Triticum aestivum L.) Genotypes against Karnal Bunt (Tilletia indica) under Arid Conditions | *Egyptian Journal of Agronomy*, 44(1), p. 49. |
+| 2021 | Lifestyle and Dietary Habits of Covid-19 Positive Patients | *EC Endocrinology and Metabolic Research*, 6(1), 28–36. [Article](https://ecronicon.net/ECEMR/00240) |
+
+### Publication record note
+
+**Use of Medicinal Plants for Respiratory Diseases in Bahawalpur, Pakistan** (2021), *BioMed Research International*, was retracted in 2024. It is listed here for transparency only. [Original record](https://pubmed.ncbi.nlm.nih.gov/33884265/) · [Retraction notice](https://doi.org/10.1155/2024/9876404).
+
+## Research interests
+
+- Plant pathology, botany and sustainable agriculture
+- Urban biodiversity, nature-based solutions and climate resilience
+- Air and water quality, greenhouse gas inventories and environmental analysis
+- Scientific writing, evidence synthesis and AI evaluation
+
+This portfolio links to publicly available publications and institutional reports. Original publisher and institutional rights remain with their respective owners; confidential project records and unpublished datasets are not included.
