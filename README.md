@@ -8,8 +8,10 @@ I am a Project Officer – Biodiversity at The Urban Unit, Pakistan. My work spa
 
 ## Project case studies
 
-- [Bahawalpur City Biodiversity Action Plan](bahawalpur-city-biodiversity-action-plan.md) — field surveys, analysis, report writing, action planning, and stakeholder consultation.
-- [Bahawalpur Air Quality Action Plan](bahawalpur-air-quality-action-plan.md) — air monitoring, pollutant analysis, and technical planning.
+- [Bahawalpur City Biodiversity Action Plan](bahawalpur-city-biodiversity-action-plan.md) — surveys, analysis, report writing, action planning, and stakeholder consultation.
+- [Bahawalpur Air Quality Action Plan](bahawalpur-air-quality-action-plan.md) — air monitoring, pollutant analysis, technical planning and fieldwork.
+- [Karachi Climate Action Plan — Biodiversity and Nature-Based Solutions](karachi-climate-action-plan-biodiversity.md) — public climate plan biodiversity references.
+- [Karachi City Biodiversity Index](karachi-city-biodiversity-index.md) — ecological baselining and indicator research.
 
 ## Published technical project
 
