@@ -1,7 +1,7 @@
 # Sustainable Development Goals (SDGs) and Third-Party Validation (TPV)
 
 **Organisation:** The Urban Unit  
-**Location:** Punjab, Pakistan  
+**Location:** Bahawalpur, Punjab, Pakistan  
 **Role:** Project Officer – Biodiversity | Development monitoring and validation assignments
 
 ## Project overview
@@ -12,11 +12,13 @@ Sustainable urban development requires reliable information about development sc
 
 - Contributed to urban development assignments linked to the Sustainable Development Goals.
 - Supported digitization and organization of development-related information.
-- Participated in third-party validation assignments, applying an evidence-based approach to project monitoring and verification.
+- Participated in stakeholder meetings to coordinate SDG-related development and validation activities.
+- Carried out third-party validation (TPV) of Bahawalpur road schemes in collaboration with the engineering team.
+- Supported evidence-based monitoring, verification and documentation of road development schemes.
 
 ## Skills demonstrated
 
-SDG-aligned development planning, data management and digitization, third-party validation, programme monitoring, and technical documentation.
+SDG-aligned development planning, data management and digitization, third-party validation, programme monitoring, stakeholder coordination, road scheme verification with engineering teams, and technical documentation.
 
 ## Public programme references
 
