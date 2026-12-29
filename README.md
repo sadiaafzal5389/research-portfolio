@@ -6,6 +6,11 @@ I am a Project Officer – Biodiversity at The Urban Unit, Pakistan. My work spa
 
 [Google Scholar](https://scholar.google.com/citations?user=OLtyoZ8AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/sadia-afzal-10076816b/)
 
+## Project case studies
+
+- [Bahawalpur City Biodiversity Action Plan](bahawalpur-city-biodiversity-action-plan.md) — field surveys, analysis, report writing, action planning, and stakeholder consultation.
+- [Bahawalpur Air Quality Action Plan](bahawalpur-air-quality-action-plan.md) — air monitoring, pollutant analysis, and technical planning.
+
 ## Published technical project
 
 ### Bahawalpur City Biodiversity Action Plan (2025)
