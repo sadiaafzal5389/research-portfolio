@@ -34,4 +34,10 @@ The jointly authored *Bahawalpur City Biodiversity Action Plan* identifies actio
 
 The report is a team publication. This case study describes my contributions; it does not claim sole authorship or disclose unpublished project records.
 
+## Stakeholder consultation
+
+![Consultation with zoological experts from academia](https://github.com/user-attachments/assets/7685c4bb-cf27-4398-ab19-9eccacca9424)
+
+*Figure 5, Bahawalpur City Biodiversity Action Plan (2025), page 10. Photo credit: The Urban Unit.*
+
 [Back to research portfolio](README.md)
