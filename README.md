@@ -15,6 +15,7 @@ I am a Project Officer – Biodiversity at The Urban Unit, Pakistan. My work spa
 - [Pakpattan — Dal Waryam Forest Park Development](pakpattan-dal-waryam-forest-park.md) — forest conservation proposal and conceptual design, Sahiwal Regional Development Plan.
 - [Apni Chhat Apna Ghar Programme (ACAG)](apni-chhat-apna-ghar-impact-study.md) — T1, T2, FV approvals and social and environmental impact assessment.
 - [Sustainable Development Goals (SDGs) and Third-Party Validation (TPV)](sustainable-development-goals-third-party-validation.md) — stakeholder meetings and Bahawalpur road scheme validation with the engineering team.
+- [WATSAN – 200 Cities Digitization | Roads and Parks](watsan-200-cities-roads-parks-digitization.md) — GIS-based roads and public parks mapping.
 
 ## Published technical project
 
@@ -46,4 +47,3 @@ I am a Project Officer – Biodiversity at The Urban Unit, Pakistan. My work spa
 - Scientific writing, evidence synthesis and AI evaluation
 
 This portfolio links to publicly available publications and institutional reports. Original publisher and institutional rights remain with their respective owners; confidential project records and unpublished datasets are not included.
-
