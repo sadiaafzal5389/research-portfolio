@@ -14,6 +14,18 @@ The Urban Unit’s Digitization/Mapping of WATSAN (Water & Sanitation) Infrastru
 - Contributed to the mapping of public parks and green spaces as municipal assets.
 - Supported organization of road and park spatial information for urban development and asset planning.
 
+## Town-level plans
+
+My WATSAN-related planning and digitization assignments included the following five towns in the Bahawalpur region:
+
+- Samma Satta – Town Sectoral Plan
+- Yazman – Town Sectoral Plan
+- Ahmadpur East – Town Sectoral Plan
+- Khairpur Tamewali – Town Sectoral Plan
+- Uch Sharif – Town Sectoral Plan
+
+My focus was on road and park mapping and spatial information to support town-level infrastructure and green-space planning.
+
 ## Skills demonstrated
 
 GIS-based digitization, spatial data management, road network mapping, urban green-space mapping, and evidence-based municipal planning.
@@ -25,3 +37,4 @@ GIS-based digitization, spatial data management, road network mapping, urban gre
 Internal datasets and unpublished maps are not reproduced.
 
 [Back to research portfolio](README.md)
+
